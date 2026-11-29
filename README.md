@@ -24,16 +24,7 @@
 
 ---
 
-<p align="center">
-  <img src="docs/digest/knowledge-web.png" width="88%" alt="知识脉络：关系图谱 + 反向链接 + 词条详情" />
-</p>
-<p align="center"><sub>离线 HTML 工作台「知识脉络」视图 —— 文章成节点、按主题着色、<code>crossRefs</code> 连线，点节点即看正向引用与反向链接（真实采集：晚点LatePost + 数字生命卡兹克）</sub></p>
-
-<p align="center">
-  <img src="docs/xhs/page-01.png" width="40%" alt="给 Claude 装个公众号采集技能" />
-  &nbsp;
-  <img src="docs/xhs/page-04.png" width="40%" alt="离线 HTML 工作台" />
-</p>
+> **离线 HTML 工作台「知识脉络」视图** —— 文章成节点、按主题着色、`crossRefs` 连线，点节点即看正向引用与反向链接（真实采集：晚点LatePost + 数字生命卡兹克）。界面预览可从 `docs/xhs/` 下的设计稿 HTML 直接打开。
 
 ---
 
@@ -104,10 +95,6 @@ python3 kb.py serve              # 推荐：本地服务，收藏夹自动存回
 
 `kb.py export-html` 把整个知识库渲染进一个**单文件 `output/digest.html`**（CSS/JS 全内嵌），双击即开、不需服务器、断网也能看。四个视图：**总览 / 文章库 / 知识脉络 / 收藏夹**。
 
-<p align="center">
-  <img src="docs/digest/knowledge-web.png" width="92%" alt="知识脉络：关系图谱 + 反向链接" />
-</p>
-
 其中**「知识脉络」**把知识库从平铺列表升级成**能看见关系的网络**（思路借鉴 wiki / Obsidian）：
 
 - **关系图谱** —— 文章成节点、按主题着色，`crossRefs` 连成朱砂色脉络；点节点即聚焦其邻域，支持拖拽平移 / 滚轮缩放 / 图例按主题筛选；
@@ -135,11 +122,7 @@ python3 kb.py apply --file batch.json                # 写回分析与关联
 python3 kb.py export-html
 ```
 
-20 篇被归入 **6 个主题**（AI 算力与存储 / AI 资本与商业化 / 超级 App 的 AI 改造 / Agent 与 Coding 工程 / AI 时代的人与方法 / 消费与出行）。最妙的是**跨公众号的连线**：agent 把有承接关系的文章互相写进 `crossRefs`，于是点中晚点的《三波人接力，六个月捧出一万亿》（智谱冲上万亿），右栏的「被谁引用」里就出现了卡兹克的《实测 GLM-5.2》——GLM 正是智谱的模型，两个号的内容被脉络自动接上了：
-
-<p align="center">
-  <img src="docs/digest/knowledge-web-focus.png" width="92%" alt="点选智谱万亿一文，反向链接里出现跨公众号关联的 GLM 实测" />
-</p>
+20 篇被归入 **6 个主题**（AI 算力与存储 / AI 资本与商业化 / 超级 App 的 AI 改造 / Agent 与 Coding 工程 / AI 时代的人与方法 / 消费与出行）。最妙的是**跨公众号的连线**：agent 把有承接关系的文章互相写进 `crossRefs`，于是点中晚点的《三波人接力，六个月捧出一万亿》（智谱冲上万亿），右栏的「被谁引用」里就出现了卡兹克的《实测 GLM-5.2》——GLM 正是智谱的模型，两个号的内容被脉络自动接上了。
 
 > 以上为**真实采集**数据（晚点LatePost + 数字生命卡兹克，各 10 篇，2026-06），由本地 agent 逐篇精析并归类。换成你关心的公众号，照此流程即可。
 
